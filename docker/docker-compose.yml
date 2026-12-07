@@ -1,0 +1,10 @@
+﻿services:
+  backend:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+    image: landslide-backend:0.1
+    container_name: landslide-backend
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
